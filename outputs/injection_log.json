@@ -1,0 +1,37 @@
+{
+  "rows_before_injection": 569,
+  "noise": {
+    "column": "texture_mean",
+    "noise_std": 0.6452,
+    "rows_affected": 569
+  },
+  "outliers": {
+    "radius_mean": 11,
+    "area_mean": 11,
+    "perimeter_mean": 11,
+    "smoothness_mean": 11,
+    "concavity_mean": 11,
+    "texture_worst": 11
+  },
+  "missing": {
+    "radius_mean": 34,
+    "texture_mean": 34,
+    "perimeter_mean": 34,
+    "area_mean": 34,
+    "smoothness_mean": 34,
+    "compactness_mean": 34,
+    "concavity_mean": 34,
+    "symmetry_mean": 34,
+    "radius_worst": 34,
+    "area_worst": 34,
+    "size_category": 34
+  },
+  "infinite": {
+    "fractal_dimension_mean": 4
+  },
+  "duplicates": 8,
+  "rows_after_injection": 577,
+  "total_missing_cells": 376,
+  "total_outliers_injected": 66,
+  "source": "scikit-learn bundled copy of the UCI/Kaggle WDBC dataset"
+}

@@ -1,0 +1,3 @@
+Pair,Euclidean,Manhattan,Cosine similarity
+Query(M) vs Nearest same class(M),3.5044,15.3184,0.8126
+Query(M) vs Nearest other class(B),6.2485,26.6166,0.192
