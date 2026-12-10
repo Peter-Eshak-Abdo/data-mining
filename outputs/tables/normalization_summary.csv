@@ -1,4 +1,0 @@
-Feature,Original min,Original max,Min-Max range,Z-Score mean / std,Decimal j,Decimal range
-area_mean,143.5,1308.9,"[0.00, 1.00]",-0.00 / 1.00,4,"[0.0143, 0.1309]"
-radius_mean,6.981,21.474999999999998,"[0.00, 1.00]",0.00 / 1.00,2,"[0.0698, 0.2147]"
-smoothness_mean,0.05957500000000001,0.132095,"[0.00, 1.00]",-0.00 / 1.00,0,"[0.0596, 0.1321]"
